@@ -1,0 +1,6 @@
+m1 VALID 9 9
+m2 VALID 6 6
+m3 VALID 6 9
+m4 INVALID 6 -
+m5 INVALID - -
+m6 INVALID - -

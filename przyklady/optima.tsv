@@ -1,0 +1,9 @@
+A.txt	4 4 H DOM 9
+B.txt	PASS
+C.txt	1 2 V DOM 6
+C.txt	2 1 H DOM 6
+C.txt	2 2 H DOM 6
+C.txt	2 2 V DOM 6
+D.txt	2 2 H DO 3
+D.txt	2 3 H OD 3
+E.txt	PASS

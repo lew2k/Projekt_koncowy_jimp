@@ -1,0 +1,6 @@
+m1 4 4 H DOM 9
+m2 5 3 H DAM 6
+m3 4 4 H DOM 6
+m4 1 1 H DAM 6
+m5 PASS
+m6 FORMAT_ERROR
